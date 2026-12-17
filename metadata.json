@@ -1,0 +1,10 @@
+{
+  "name": "Stokes Land Services LLC",
+  "description": "Stokes Land Services LLC | Lecanto & Citrus County, FL\n4255 W Whippoorwill St, Lecanto, FL 34461 · (352) 628-4061 · Mon–Sat 7:00 AM–6:00 PM\nLand Clearing • Forestry Mulching • Dirt Grading • Stump Removal & Site Prep",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
